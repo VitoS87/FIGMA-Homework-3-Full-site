@@ -1,0 +1,1294 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+@font-face {
+    font-family: 'Roboto'; 
+    src: url(Roboto.ttf); 
+}
+.header{
+    width: 1200px;  
+    height: 1375px;
+    background-color: #004449;
+    background-size: cover;
+}
+.p1{
+    width: 254px;
+    height: 16px;
+    position: absolute;
+    top: 44px;
+    left: 184px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #D7FFC2;
+}
+.login{
+    width: 58px;
+    height: 16px;
+    position: absolute;
+    top: 44px;
+    left: 901px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 1.6px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFEF0;
+}
+.p2{
+    width: 634px;
+    height: 88px;
+    position: absolute;
+    top: 340px;
+    left: 331px;
+    font-family: Roboto;
+    font-size: 80px;
+    line-height: 88px;
+    letter-spacing: 0%;
+    color: #FFFEF0;
+}
+.p3{
+   width: 563px;
+    height: 88px;
+    position: absolute;
+    top: 428px;
+    left: 331px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 88px;
+    letter-spacing: 0%;
+    color: #FFAC7F;
+}
+.p4{
+    width: 495px;
+    height: 48px;
+    position: absolute;
+    top: 540px;
+    left: 331px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #FFFEF0;
+}
+.button1{
+    width: 338px;
+    height: 56px;
+    position: absolute;
+    top: 660px;
+    left: 331px;
+    border-radius: 800px;
+    border-width: 2px;
+    background-color: #0BFF80;
+    border-color: #0BFF80;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p5{
+    width: 449px;
+    height: 48px;
+    position: absolute;
+    top: 588px;
+    left: 331px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #FFFEF0;
+}
+.p6{
+    width: 238px;
+    height: 24px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #004449;
+}
+.p7{
+    width: 116px;
+    height: 24px;
+    position: absolute;
+    top: 1100px;
+    left: 542px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #FFFEF0;
+}
+.img1{
+    width: 24px;
+    height: 24px;
+}
+.img2{
+    width: 76px;
+    height: 54px;
+    position: absolute;
+    top: 1172px;
+    left: 48px;
+}
+.img3{
+    width: 72px;
+    height: 54px;
+    position: absolute;
+    top: 1172px;
+    left: 303px;
+}
+.img4{
+    width: 71px;
+    height: 54px;
+    position: absolute;
+    top: 1172px;
+    left: 555px;
+}
+.img5{
+    width: 116px;
+    height: 54px;
+    position: absolute;
+    top: 1172px;
+    left: 805px;
+}
+.img6{
+    width: 52px;
+    height: 54px;
+    position: absolute;
+    top: 1172px;
+    left: 1100px;
+}
+.section1{
+    width: 1200px;
+    height: 1199px;
+    position: absolute;
+    top: 1375px;
+    background-image: url(background1.png);
+}
+.img7{
+    width: 187px;
+    height: 221px;
+    position: absolute;
+    top: 181px;
+    left: 101px;
+}
+.img8{
+    width: 130px;
+    height: 155px;
+    position: absolute;
+    top: 221px;
+    left: 535px;
+}
+.img9{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 221px;
+    left: 930px;
+}
+.img10{
+    width: 357px;
+    height: 184px;
+    position: absolute;
+    top: 371px;
+    left: 16px;
+}
+.img11{
+    width: 357px;
+    height: 184px;
+    position: absolute;
+    top: 371px;
+    left: 421px;
+}
+.img12{
+    width: 357px;
+    height: 184px;
+    position: absolute;
+    top: 371px;
+    left: 827px;
+}
+.img13{
+    width: 764px;
+    height: 372px;
+    position: absolute;
+    top: 827px;
+    left: 218px;
+}
+.p8{
+    width: 250px;
+    height: 64px;
+    position: absolute;
+    top: 112px;
+    left: 395px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p9{
+    width: 12px;
+    height: 64px;
+    position: absolute;
+    top: 103px;
+    left: 645px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 8px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p10{
+    width: 144px;
+    height: 64px;
+    position: absolute;
+    top: 112px;
+    left: 661px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p11{
+    width: 258px;
+    height: 32px;
+    position: absolute;
+    top: 403px;
+    left: 66px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p12{
+    width: 304px;
+    height: 72px;
+    position: absolute;
+    top: 455px;
+    left: 43px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.32px;
+    text-align: center;
+    color: #004449;
+}
+.p13{
+    width: 255px;
+    height: 32px;
+    position: absolute;
+    top: 403px;
+    left: 472px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p14{
+    width: 299px;
+    height: 72px;
+    position: absolute;
+    top: 455px;
+    left: 450px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.32px;
+    text-align: center;
+    color: #004449;
+}
+.p15{
+    width: 148px;
+    height: 32px;
+    position: absolute;
+    top: 403px;
+    left: 931px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p16{
+    width: 308px;
+    height: 72px;
+    position: absolute;
+    top: 455px;
+    left: 851px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.32px;
+    text-align: center;
+    color: #004449;
+}
+.p17{
+    width: 352px;
+    height: 64px;
+    position: absolute;
+    top: 883px;
+    left: 357px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #004449;
+}
+.p18{
+    width: 134px;
+    height: 64px;
+    position: absolute;
+    top: 883px;
+    left: 709px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #007A83;
+}
+.p19{
+    width: 597px;
+    height: 48px;
+    position: absolute;
+    top: 967px;
+    left: 301px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 24px;
+    letter-spacing: 0.32px;
+    text-align: center;
+    color: #004449;
+}
+.button2{
+    width: 140px;
+    height: 100px;
+    position: absolute;
+    top: 1049px;
+    left: 530px;
+    border-radius: 800px;
+    border-width: 2px;
+    background-color: #483CFF;
+    border-color: #483CFF ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p20{
+    width: 72px;
+    height: 96px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1.6px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFEF0;
+}
+.section2{
+    width: 1200px;
+    height: 894px;
+    position: absolute;
+    top: 2574px;
+    background-color: #FFFEF0;
+}
+.p21{
+    width: 244px;
+    height: 59px;
+    position: absolute;
+    top: 184px;
+    left: 274px;
+    border-radius: 8px;
+    background-color: #D7FFC2;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+    }
+    .p22{
+        width: 409px;
+        height: 64px;
+        position: absolute;
+        top: 184px;
+        left: 518px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .img14{
+        width: 226px;
+        height: 297px;
+        position: absolute;
+        top: 335px;
+        left: 16px;
+    }
+    .img15{
+        width: 226px;
+        height: 297px;
+        position: absolute;
+        top: 335px;
+        left: 958px;
+    }
+    .img16{
+        width: 246px;
+        height: 324px;
+        position: absolute;
+        top: 317px;
+        left: 220px;
+    }
+    .img17{
+        width: 246px;
+        height: 324px;
+        position: absolute;
+        top: 317px;
+        left: 733px;
+    }
+    .img18{
+        width: 270px;
+        height: 356px;
+        position: absolute;
+        top: 296px;
+        left: 465px;
+    }
+    .price1{
+        width: 108px;
+        height: 53px;
+        position: absolute;
+        top: 603px;
+        left: 75px;
+        border-radius: 800px;
+        background-color: #FDD6BA;
+        display: flex;
+        justify-content: center;
+    }
+    .price2{
+        width: 118px;
+        height: 58px;
+        position: absolute;
+        top: 610px;
+        left: 284px;
+        border-radius: 800px;
+        background-color: #FDD6BA;
+        display: flex;
+        justify-content: center;
+    }
+    .price3{
+        width: 123px;
+        height: 64px;
+        position: absolute;
+        top: 618px;
+        left: 538px;
+        border-radius: 800px;
+        background-color: #FDD6BA;
+        display: flex;
+        justify-content: center;
+    }
+    .price4{
+        width: 117px;
+        height: 58px;
+        position: absolute;
+        top: 610px;
+        left: 798px;
+        border-radius: 800px;
+        background-color: #FDD6BA;
+        display: flex;
+        justify-content: center;
+    }
+    .price5{
+        width: 104px;
+        height: 53px;
+        position: absolute;
+        top: 610px;
+        left: 1019px;
+        border-radius: 800px;
+        background-color: #FDD6BA;
+        display: flex;
+        justify-content: center;
+    }
+    .p23{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p24{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 56px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p25{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 35px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p26{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 61px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p27{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 45px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p28{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 71px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p29{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 35px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p30{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 61px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p31{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p32{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 34px;
+        line-height: 56px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p33{
+        position: absolute;
+        top: 665px;
+        left: 49px;
+    }
+    .p34{
+        position: absolute;
+        top: 678px;
+        left: 260px;
+    }
+    .p35{
+        position: absolute;
+        top: 694px;
+        left: 509px;
+    }
+    .p36{
+        position: absolute;
+        top: 678px;
+        left: 773px;
+    }
+    .p37{
+        position: absolute;
+        top: 665px;
+        left: 995px;
+    }
+    .button3{
+        width: 48px;
+        height: 48px;
+        position: absolute;
+        top: 462px;
+        left: 64px;
+        border-radius: 800px;
+        border-color: #004449;
+        background-color: #004449;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .button4{
+        width: 48px;
+        height: 48px;
+        position: absolute;
+        top: 462px;
+        left: 1088px;
+        border-radius: 800px;
+        border-color: #004449;
+        background-color: #004449;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .city1{
+        position: absolute;
+        top: 690px;
+        left: 3px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p38{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p39{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .arrow5{
+        width: 20px;
+        height: 20px;
+    }
+    .city2{
+        position: absolute;
+        top: 706px;
+        left: 207px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p40{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p41{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .city3{
+        position: absolute;
+        top: 725px;
+        left: 471px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p42{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p43{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .city4{
+        position: absolute;
+        top: 706px;
+        left: 694px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p44{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p45{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .city5{
+        position: absolute;
+        top: 690px;
+        left: 967px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p46{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p47{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 25px;
+        line-height: 40px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .section3{
+        width: 1200px;
+        height: 1078px;
+        position: absolute;
+        top: 3468px;
+        background-image: url(background2.png);
+    }
+    .p48{
+        width: 430;
+        height: 70;
+        position: absolute;
+        top: 127px;
+        left: 385px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 64px;
+        line-height: 70px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .p49{
+        width: 324px;
+        height: 70px;
+        position: absolute;
+        top: 197px;
+        left: 303px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 64px;
+        line-height: 70px;
+        letter-spacing: 0%;
+        text-align: center;
+        background-color: #D7FFC2;
+        color: #004449;
+    }
+    .p50{
+        width: 269px;
+        height: 70px;
+        position: absolute;
+        top: 197px;
+        left: 635px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 64px;
+        line-height: 70px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #004449;
+    }
+    .img21{
+        width: 345px;
+        height: 130px;
+        position: absolute;
+        top: 356px;
+        left: 428px;
+    }
+    .text1{
+        width: 326px;
+        height: 365px;
+        padding-left: 32px;
+        padding-top: 51px;
+        padding-bottom: 40px;
+        position: absolute;
+        top: 481px;
+        left: 42px;
+        border-radius: 8px;
+        background-color: #FFFEF0;
+        display: flex;
+        flex-direction: column;
+    }
+    .p51{
+        width: 256px;
+        height: 216px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p52{
+        width: 85px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+        margin-top: 100px;
+    }
+    .p53{
+        width: 57px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .text2{
+        width: 326px;
+        height: 365px;
+        padding-left: 32px;
+        padding-top: 51px;
+        padding-bottom: 40px;
+        position: absolute;
+        top: 481px;
+        left: 422px;
+        border-radius: 8px;
+        background-color: #FFFEF0;
+        display: flex;
+        flex-direction: column;
+    }
+    .p54{
+        width: 252px;
+        height: 144px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p55{
+        width: 65px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+        margin-top: 168px;
+    }
+    .p56{
+        width: 130px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .text3{
+        width: 326px;
+        height: 365px;
+        padding-left: 32px;
+        padding-top: 51px;
+        padding-bottom: 40px;
+        position: absolute;
+        top: 481px;
+        left: 802px;
+        border-radius: 8px;
+        background-color: #FFFEF0;
+        display: flex;
+        flex-direction: column;
+    }
+    .p57{
+        width: 261px;
+        height: 168px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .p58{
+        width: 90px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+        margin-top: 145px;
+    }
+    .p59{
+        width: 129px;
+        height: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #004449;
+    }
+    .button5{
+        width: 48px;
+        height: 48px;
+        position: absolute;
+        top: 902px;
+        left: 528px;
+        border-radius: 800px;
+        border-color: #004449;
+        background-color: #004449;
+    }
+    .button6{
+        width: 48px;
+        height: 48px;
+        position: absolute;
+        top: 902px;
+        left: 624px;
+        border-radius: 800px;
+        border-color: #004449;
+        background-color: #004449;
+    }
+    .section4{
+        width: 1200px;
+        height: 644px;
+        position: absolute;
+        top: 4546px;
+        background-color: #FFFEF0;
+    }
+    .extra{
+        width: 944px;
+        height: 388px;
+        position: absolute;
+        top: 128px;
+        left: 128px;
+        border-radius: 8px;
+        background-color: #BAEBFF;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .p60{
+        width: 699px;
+        height: 64px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 64px;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+    .p61{
+        width: 465px;
+        height: 64px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+    .button7{
+        width: 140px;
+        height: 100px;
+        border-radius: 800px;
+        border-width: 2px;
+        background-color: #483CFF;
+        border-color: #483CFF;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p62{
+        width: 72px;
+        height: 96px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 1.6px;
+        text-align: center;
+        text-transform: uppercase;
+        color: #FFFEF0;
+    }
+    .img24{
+        width: 384px;
+        height: 327px;
+        position: absolute;
+        top: 38px;
+        left: 28px;
+    }
+    .section5{
+        width: 1200px;
+        height: 488px;
+        position: absolute;
+        top: 5190px;
+        background-color: #004449;
+    }
+    .p63{
+        width: 52px;
+        height: 24px;
+        position: absolute;
+        top: 64px;
+        left: 24px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #FFFEF0;
+    }
+    .p64{
+        width: 90px;
+        height: 24px;
+        position: absolute;
+        top: 64px;
+        left: 318px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #FFFEF0;
+    }
+    .p65{
+        width: 69px;
+        height: 24px;
+        position: absolute;
+        top: 64px;
+        left: 612px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #FFFEF0;
+    }
+    .p66{
+        width: 81px;
+        height: 24px;
+        position: absolute;
+        top: 64px;
+        left: 906px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #FFFEF0;
+    }
+    li{
+        list-style: none;
+    }
+    .li1 a{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #FFFEF0;
+    }
+    .li2 a{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #FFFEF0;
+    }
+    .li3 a{
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #FFFEF0;
+    }
+    .li1{
+        height: 282px;
+        width: 190px;
+        position: absolute;
+        top: 136px;
+        left: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .li2{
+        height: 282px;
+        width: 249px;
+        position: absolute;
+        top: 136px;
+        left: 318px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .li3{
+        height: 44px;
+        width: 114px;
+        position: absolute;
+        top: 136px;
+        left: 612px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .facebook{
+        width: 32px;
+        height: 32px;
+        position: absolute;
+        top: 120px;
+        left: 906px;
+    }
+    .youtube{
+        width: 32px;
+        height: 32px;
+        position: absolute;
+        top: 168px;
+        left: 906px;
+    }
+    .in{
+        width: 32px;
+        height: 32px;
+        position: absolute;
+        top: 120px;
+        left: 1098px;
+    }
+    .footer{
+        width: 1200px;
+        height: 87px;
+        position: absolute;
+        top: 5678px;
+        background-color: #FFFEF0;
+    }
+    .logo{
+        width: 55px;
+        height: 55px;
+        position: absolute;
+        top: 16px;
+        left: 24px;
+    }
+    .terms{
+        width: 56px;
+        height: 16px;
+        position: absolute;
+        top: 35px;
+        left: 917px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #004449;
+    }
+    .privacy{
+        width: 71px;
+        height: 16px;
+        position: absolute;
+        top: 35px;
+        left: 981px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #004449;
+    }
+    .p67{
+        width: 116px;
+        height: 16px;
+        position: absolute;
+        top: 35px;
+        left: 1060px;
+        font-family: Roboto;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        color: #004449;
+    }
